@@ -1,18 +1,18 @@
 <h1 align="center">Hi there, I'm Fajar 👋</h1>
 
 <p align="center">
-  🛠️ Backend Developer · Laravel · ERP & Business Systems · ⚡ Growing into Fullstack
+  🛠️ Full-Stack Developer · Laravel · React · ERP & SaaS Systems
 </p>
 
 ---
 
 ### 👨‍💻 About Me
 
-- 🧑‍💻 Full-time backend developer building business systems with **Laravel** (REST API, Sanctum auth, RBAC, multi-tenant)
+- 🧑‍💻 Back End Developer (contract) building business systems with **Laravel** (REST API, Sanctum auth, RBAC, multi-tenant) and the **React, TypeScript & TailwindCSS** screens on top of them
 - 🏭 Working on ERP, asset/cylinder management, a multi-tenant SaaS POS, and company web profiles
-- ⚛️ Expanding into frontend with **React, TypeScript & TailwindCSS** to work fullstack
+- 💼 Taking on freelance full-stack projects on the side
 - 🚀 Love building side projects to sharpen skills and explore tech
-- 📫 Reach me on [**LinkedIn**](https://www.linkedin.com/in/fjarmdhn/) or [**Instagram**](https://instagram.com/fjarmdhn__)
+- 📫 Reach me on [**LinkedIn**](https://www.linkedin.com/in/fjarmdhn/), [**Instagram**](https://instagram.com/fjarmdhn__) or see my designs on [**Dribbble**](https://dribbble.com/fjarmdhn)
 
 ---
 
@@ -24,8 +24,9 @@
 | 🛢️ **Cylinder Management System (CMS)** _(private · in development)_ | Web-based asset management: movements, repairs, condition inspection, hour meter, warehouse, RBAC & reports | Laravel 13, React 19, TypeScript |
 | 🧾 **SaaS POS** _(private · in development)_ | Multi-tenant point-of-sale: cashier & shift, promo/loyalty, commission, booking, subscription billing, offline sync, RBAC | Laravel 13, React 19, TypeScript, Tailwind |
 | 🏭 **AFS Manufacture Web Profile** _(private)_ | Company profile website, backend + frontend | Laravel, React, TypeScript, Tailwind |
-| 🏨 [Bumi Paseban Web Profile](https://bumipaseban.com/) | Company profile website | Laravel |
-| 🌐 [Personal Website](https://fjarmdhn.github.io) | Portfolio, made with 💙 | HTML, CSS, JS |
+| 🌐 [Personal Website](https://fjarmdhn.github.io) | Portfolio, made with 💙 | React, TypeScript, Vite, Tailwind |
+
+Earlier work: service and complaint-management websites, a hotel & resort website (Bumi Paseban, archived) and UI/UX designs in Figma (furniture, agency, boarding house, coffee shop). See the [portfolio](https://fjarmdhn.github.io) and [Dribbble](https://dribbble.com/fjarmdhn).
 
 > _Most work projects are private. Happy to walk through the architecture & approach if you're curious!_
 
