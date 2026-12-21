@@ -20,10 +20,10 @@
 
 | Project | Description | Stack |
 |---|---|---|
-| 🏢 **ERP System** _(private)_ | Quotation, Work Order, Sales Order, Delivery Order, Invoice, costing, export & audit/flow logging | Laravel API, React |
-| 🛢️ **Cylinder Management System (CMS)** _(private · in development)_ | Web-based asset management: movements, repairs, condition inspection, hour meter, warehouse, RBAC & reports | Laravel 13, React 19, TypeScript |
-| 🧾 **SaaS POS** _(private · in development)_ | Multi-tenant point-of-sale: cashier & shift, promo/loyalty, commission, booking, subscription billing, offline sync, RBAC | Laravel 13, React 19, TypeScript, Tailwind |
-| 🏭 **AFS Manufacture Web Profile** _(private)_ | Company profile website, backend + frontend | Laravel, React, TypeScript, Tailwind |
+| 🏢 **ERP System** _(private · work at Andalan)_ | Quotation, Work Order, Sales Order, Delivery Order, Invoice, costing, export & audit/flow logging | Laravel API, React |
+| 🛢️ **Cylinder Management System (CMS)** _(private · in development · work at Andalan)_ | Web-based asset management: movements, repairs, condition inspection, hour meter, warehouse, RBAC & reports | Laravel 13, React 19, TypeScript |
+| 🧾 **SaaS POS** _(private · in development · freelance)_ | Multi-tenant point-of-sale: cashier & shift, promo/loyalty, commission, booking, subscription billing, offline sync, RBAC | Laravel 13, React 19, TypeScript, Tailwind |
+| 🏭 **AFS Manufacture Web Profile** _(private · freelance)_ | Company profile website, backend + frontend | Laravel, React, TypeScript, Tailwind |
 | 🌐 [Personal Website](https://fjarmdhn.github.io) | Portfolio, made with 💙 | React, TypeScript, Vite, Tailwind |
 
 Earlier work: service and complaint-management websites, a hotel & resort website (Bumi Paseban, archived) and UI/UX designs in Figma (furniture, agency, boarding house, coffee shop). See the [portfolio](https://fjarmdhn.github.io) and [Dribbble](https://dribbble.com/fjarmdhn).
