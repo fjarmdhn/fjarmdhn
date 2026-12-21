@@ -1,28 +1,42 @@
 <h1 align="center">Hi there, I'm Fajar 👋</h1>
 
 <p align="center">
-  🌱 Backend Developer | 🛠️ Laravel Enthusiast | ⚙️ Building ERP Systems | ⚡ Learning Frontend
+  🛠️ Backend Developer · Laravel · ERP & Business Systems · ⚡ Growing into Fullstack
 </p>
 
 ---
 
 ### 👨‍💻 About Me
 
-- 🧑‍💻 I'm currently working full-time as a backend developer, focusing on scalable systems using **Laravel**
-- 🏗️ Currently developing an **ERP system** with Laravel API for real-world business needs
-- 🌱 Learning frontend (React & TailwindCSS) to step into fullstack territory
+- 🧑‍💻 Full-time backend developer building business systems with **Laravel** (REST API, Sanctum auth, RBAC, multi-tenant)
+- 🏭 Working on ERP, asset/cylinder management, a multi-tenant SaaS POS, and company web profiles
+- ⚛️ Expanding into frontend with **React, TypeScript & TailwindCSS** to work fullstack
 - 🚀 Love building side projects to sharpen skills and explore tech
-- 📫 Reach me on: [**LinkedIn**](https://www.linkedin.com/in/fjarmdhn/) or DM via [**Instagram**](https://instagram.com/fjarmdhn__)
+- 📫 Reach me on [**LinkedIn**](https://www.linkedin.com/in/fjarmdhn/) or [**Instagram**](https://instagram.com/fjarmdhn__)
+
+---
+
+### 🔗 Featured Projects
+
+| Project | Description | Stack |
+|---|---|---|
+| 🏢 **ERP System** _(private)_ | Quotation, Work Order, Sales Order, Delivery Order, Invoice, costing, export & audit/flow logging | Laravel API, React |
+| 🛢️ **Cylinder Management System (CMS)** _(private)_ | Web-based asset management: movements, repairs, condition inspection, hour meter, warehouse, RBAC & reports | Laravel 13, React 19, TypeScript |
+| 🧾 **SaaS POS** _(private)_ | Multi-tenant point-of-sale: cashier & shift, promo/loyalty, commission, booking, subscription billing, offline sync, RBAC | Laravel 13, React 19, TypeScript, Tailwind |
+| 🏭 **AFS Manufacture Web Profile** _(private)_ | Company profile website, backend + frontend | Laravel, React, TypeScript, Tailwind |
+| 🏨 [Bumi Paseban Web Profile](https://bumipaseban.com/) | Company profile website | Laravel |
+| 🌐 [Personal Website](https://fjarmdhn.github.io) | Portfolio, made with 💙 | HTML, CSS, JS |
+
+> _Most work projects are private. Happy to walk through the architecture & approach if you're curious!_
 
 ---
 
 ### 🧰 Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=laravel,php,mysql,postgres,js,nodejs,expressjs,react" />
+  <img src="https://skillicons.dev/icons?i=laravel,php,mysql,postgres,ts,js,nodejs,expressjs,react" />
   <br/>
-  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,git,vscode,postman,figma" />
-  
+  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,vite,docker,git,vscode,postman,figma" />
 </p>
 
 ---
@@ -30,8 +44,10 @@
 ### 🔥 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=fjarmdhn&layout=compact&theme=radical" width="40%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=fjarmdhn&theme=radical" width="40%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=fjarmdhn&show_icons=true&theme=radical" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=fjarmdhn&layout=compact&theme=radical" width="48%" />
+  <br/>
+  <img src="https://streak-stats.demolab.com?user=fjarmdhn&theme=radical" width="70%" />
 </p>
 
 ---
@@ -46,28 +62,15 @@
 
 ---
 
----
-
-### 🔗 Featured Projects
-
-- 🌐 [Personal Website](https://fjarmdhn.github.io) — Made with 💙 using HTML, CSS, JS
-- 🏨 [Bumi Paseban Web Profile](https://bumipaseban.com/) (Laravel)
-- 🛠️ ERP System API (Laravel) _(private)_
-
-> _Note: Some projects are private / in development. Stay tuned!_
-
----
-
 ### 💬 Fun Facts
 
-- ☕ Probably drinking **Coffe** while coding this
+- ☕ Probably drinking **coffee** while coding this
 - 🐛 Best debugger award goes to `Log::info()`
 - 💡 `php artisan` is basically my command line BFF
-- 🔄 “Tapi di local jalan…” — famous last words
-- 🧠 Always learning, always curious — Laravel never stops teaching
+- 🔄 "Tapi di local jalan…" — famous last words
 
 ---
 
 <p align="center">
-  Thanks for visiting! 🙏 Let’s build something amazing together.
+  Thanks for visiting! 🙏 Let's build something amazing together.
 </p>
