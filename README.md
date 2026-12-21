@@ -21,8 +21,8 @@
 | Project | Description | Stack |
 |---|---|---|
 | 🏢 **ERP System** _(private)_ | Quotation, Work Order, Sales Order, Delivery Order, Invoice, costing, export & audit/flow logging | Laravel API, React |
-| 🛢️ **Cylinder Management System (CMS)** _(private)_ | Web-based asset management: movements, repairs, condition inspection, hour meter, warehouse, RBAC & reports | Laravel 13, React 19, TypeScript |
-| 🧾 **SaaS POS** _(private)_ | Multi-tenant point-of-sale: cashier & shift, promo/loyalty, commission, booking, subscription billing, offline sync, RBAC | Laravel 13, React 19, TypeScript, Tailwind |
+| 🛢️ **Cylinder Management System (CMS)** _(private · in development)_ | Web-based asset management: movements, repairs, condition inspection, hour meter, warehouse, RBAC & reports | Laravel 13, React 19, TypeScript |
+| 🧾 **SaaS POS** _(private · in development)_ | Multi-tenant point-of-sale: cashier & shift, promo/loyalty, commission, booking, subscription billing, offline sync, RBAC | Laravel 13, React 19, TypeScript, Tailwind |
 | 🏭 **AFS Manufacture Web Profile** _(private)_ | Company profile website, backend + frontend | Laravel, React, TypeScript, Tailwind |
 | 🏨 [Bumi Paseban Web Profile](https://bumipaseban.com/) | Company profile website | Laravel |
 | 🌐 [Personal Website](https://fjarmdhn.github.io) | Portfolio, made with 💙 | HTML, CSS, JS |
