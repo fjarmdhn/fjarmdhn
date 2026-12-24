@@ -48,7 +48,6 @@ Earlier work: service and complaint-management websites, a hotel & resort websit
   <img src="https://github-readme-stats.vercel.app/api?username=fjarmdhn&show_icons=true&theme=radical" width="48%" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=fjarmdhn&layout=compact&theme=radical" width="48%" />
   <br/>
-  <img src="https://streak-stats.demolab.com?user=fjarmdhn&theme=radical" width="70%" />
 </p>
 
 ---
