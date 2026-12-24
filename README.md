@@ -45,7 +45,6 @@ Earlier work: service and complaint-management websites, a hotel & resort websit
 ### 🔥 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=fjarmdhn&show_icons=true&hide_rank=true&theme=radical" width="48%" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=fjarmdhn&layout=compact&theme=radical" width="48%" />
   <br/>
 </p>
