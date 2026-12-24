@@ -12,7 +12,7 @@
 - 🏭 Working on ERP, asset/cylinder management, a multi-tenant SaaS POS, and company web profiles
 - 💼 Taking on freelance full-stack projects on the side
 - 🚀 Love building side projects to sharpen skills and explore tech
-- 📫 Reach me on [**LinkedIn**](https://www.linkedin.com/in/fjarmdhn/), [**Instagram**](https://instagram.com/fjarmdhn__) or see my designs on [**Dribbble**](https://dribbble.com/fjarmdhn)
+- 📫 Reach me on [**LinkedIn**](https://www.linkedin.com/in/fjarmdhn/) or see my designs on [**Dribbble**](https://dribbble.com/fjarmdhn)
 
 ---
 
@@ -22,7 +22,7 @@
 |---|---|---|
 | 🏢 **ERP System** _(private · work at Andalan)_ | Quotation, Work Order, Sales Order, Delivery Order, Invoice, costing, export & audit/flow logging | Laravel API, React |
 | 🛢️ **Cylinder Management System (CMS)** _(private · in development · work at Andalan)_ | Web-based asset management: movements, repairs, condition inspection, hour meter, warehouse, RBAC & reports | Laravel 13, React 19, TypeScript |
-| 🧾 **SaaS POS** _(private · in development · freelance)_ | Multi-tenant point-of-sale: cashier & shift, promo/loyalty, commission, booking, subscription billing, offline sync, RBAC | Laravel 13, React 19, TypeScript, Tailwind |
+| 🧾 **[SaaS POS](https://fjarmdhn.github.io/#/projects/saas-pos)** _(private · in development · freelance)_ | Multi-tenant point-of-sale: cashier & shift, promo/loyalty, commission, booking, subscription billing, RBAC | Laravel 13, React 19, TypeScript, Tailwind |
 | 🏭 **AFS Manufacture Web Profile** _(private · freelance)_ | Company profile website, backend + frontend | Laravel, React, TypeScript, Tailwind |
 | 🌐 [Personal Website](https://fjarmdhn.github.io) | Portfolio, made with 💙 | React, TypeScript, Vite, Tailwind |
 
@@ -35,30 +35,9 @@ Earlier work: service and complaint-management websites, a hotel & resort websit
 ### 🧰 Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=laravel,php,mysql,postgres,ts,js,nodejs,expressjs,react" />
+  <img src="https://skillicons.dev/icons?i=laravel,php,mysql,postgres,ts,js,react" />
   <br/>
-  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,vite,docker,git,vscode,postman,figma" />
-</p>
-
----
-
-### 🔥 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=fjarmdhn&show_icons=true&theme=radical" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=fjarmdhn&layout=compact&theme=radical" width="48%" />
-  <br/>
-  <img src="https://streak-stats.demolab.com?user=fjarmdhn&theme=radical" width="70%" />
-</p>
-
----
-
-### ⏱️ WakaTime Stats
-
-> _Tracking via [WakaTime](https://wakatime.com/@1a85ca35-dcb4-4664-83a5-523cd40b8413)_
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/wakatime?username=1a85ca35-dcb4-4664-83a5-523cd40b8413&layout=compact&theme=radical" width="70%" />
+  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,vite,git,vscode,postman,figma" />
 </p>
 
 ---
